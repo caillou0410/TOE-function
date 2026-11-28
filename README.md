@@ -133,21 +133,17 @@ Each admissible formula uniquely specifies at most one natural number. Therefore
 ## 7. AETERNION
 
 AETERNION is defined as:
-$$
-\boxed{\mathrm{AETERNION}:=\operatorname{TOE}^{10}(120)}
-$$
+
+$$\boxed{\mathrm{AETERNION}:=\operatorname{TOE}^{10}(120)}$$
 
 The superscript denotes functional iteration rather than exponentiation.
 Equivalently:
-$$
-a_0=120
-$$
-$$
-a_{k+1}=\operatorname{TOE}(a_k)
-$$
-$$
-\mathrm{AETERNION}=a_{10}
-$$
+
+$$a_0=120$$
+
+$$a_{k+1}=\operatorname{TOE}(a_k)$$
+
+$$\mathrm{AETERNION}=a_{10}$$
 
 At each iteration, the previous output determines the next symbol budget, maximum logical order, and maximum relation arity.
 
