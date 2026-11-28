@@ -20,7 +20,7 @@ Formulas are written in prefix notation. Parentheses, commas, and whitespace use
 
 The permitted numerical constants in $L_n$ are $$0,1,2,\ldots,n$$
 Each numerical constant counts as exactly one symbol.
-Natural numbers are interpreted as von Neumann ordinals $$0=\varnothing$$, $$k+1=k\cup\{k\}$$
+Natural numbers are interpreted as von Neumann ordinals $$0=\varnothing$$, $$k+1=k\cup\lbrace k\rbrace$$.
 
 Constants greater than $n$ are not permitted as primitive symbols. However, such numbers may be defined indirectly using admissible formulas.
 
@@ -68,7 +68,7 @@ A formula belongs to $L_n$ if and only if:
 2. Its total symbol count does not exceed $n$.
 3. Its maximum logical order does not exceed $n$.
 4. Every relation type satisfies the arity restriction.
-5. Every numerical constant belongs to $\{0,\ldots,n\}$.
+5. Every numerical constant belongs to $\lbrace 0,\ldots,n\rbrace$.
 6. It has exactly one free variable, denoted by $x$, of first-order set type.
 Formulas differing only by consistent renaming of bound variables are identified up to alpha-equivalence.
 
@@ -91,10 +91,14 @@ Higher-order domains are not assumed to be ordinary sets belonging to $V$. Their
 
 ### 3.3. Satisfaction
 
-For an admissible formula $\varphi(x)\in L_n$, write $$V\models_n\varphi(m)$$.
+For an admissible formula $\varphi(x)\in L_n$, write
+
+$$V\models_n\varphi(m)$$
 
 to indicate that $\varphi(x)$ is satisfied under the specified full typed semantics when its free variable $x$ is assigned the natural number $m$.
+
 The satisfaction notation is metatheoretical and is not a primitive symbol of the TOE language.
+
 An admissible formula cannot directly invoke the TOE function or its own unrestricted satisfaction predicate.
 
 ## 4. The TOE Function
@@ -127,8 +131,9 @@ The consistency of the complete metatheoretical specification is not established
 
 ## 6. Well-Definedness
 
-For every fixed natural number $n$, the restrictions on symbol count, logical order, relation arity, and numerical constants ensure that $L_n$ contains only finitely many formulas up to alpha-equivalence.
-Each admissible formula uniquely specifies at most one natural number. Therefore, $S_n\cup\{0\}$ is finite and nonempty, and its maximum exists and is unique under the stipulated metatheoretical assumptions.
+For every fixed positive integer $n$, the restrictions on symbol count, logical order, relation arity, and numerical constants ensure that $L_n$ contains only finitely many formulas up to alpha-equivalence.
+
+Each admissible formula uniquely specifies at most one natural number among the natural numbers. Therefore, $S_n\cup\lbrace 0\rbrace$ is finite and nonempty, and its maximum exists and is unique under the stipulated metatheoretical assumptions.
 
 ## 7. AETERNION
 AETERNION is defined as:
