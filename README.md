@@ -163,6 +163,13 @@ $$
 
 At each iteration, the previous output determines the next symbol budget, maximum logical order, and maximum relation arity.
 
-## Acknowledgements
+
+## Acknowledgements and Authorship
+
+The original TOE construction and the definition of AETERNION were developed by caillou0410 in November 2026.
 
 AI-assisted tools were used during the development and preliminary investigation of this construction. Independent mathematical verification is encouraged.
+
+The commit history of this repository provides a dated record of its publication and development.
+
+Copyright © 2026 caillou0410. All rights reserved to the extent permitted by applicable law.
