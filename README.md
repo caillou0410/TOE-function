@@ -131,19 +131,24 @@ For every fixed natural number $n$, the restrictions on symbol count, logical or
 Each admissible formula uniquely specifies at most one natural number. Therefore, $S_n\cup\{0\}$ is finite and nonempty, and its maximum exists and is unique under the stipulated metatheoretical assumptions.
 
 ## 7. AETERNION
-
 AETERNION is defined as:
 
-$$\boxed{\mathrm{AETERNION}:=\operatorname{TOE}^{10}(120)}$$
+$$\mathrm{AETERNION}:=\mathrm{TOE}^{10}(120)$$
 
 The superscript denotes functional iteration rather than exponentiation.
 Equivalently:
 
-$$a_0=120$$
+$$
+a_0=120
+$$
 
-$$a_{k+1}=\operatorname{TOE}(a_k)$$
+$$
+a_{k+1}=\mathrm{TOE}(a_k)
+$$
 
-$$\mathrm{AETERNION}=a_{10}$$
+$$
+\mathrm{AETERNION}=a_{10}
+$$
 
 At each iteration, the previous output determines the next symbol budget, maximum logical order, and maximum relation arity.
 
