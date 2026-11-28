@@ -133,7 +133,7 @@ Each admissible formula uniquely specifies at most one natural number. Therefore
 ## 7. AETERNION
 AETERNION is defined as:
 
-$$\mathrm{AETERNION}:=\mathrm{TOE}^{10}(120)$$
+$$\mathrm{AETERNION}=\mathrm{TOE}^{10}(120)$$
 
 The superscript denotes functional iteration rather than exponentiation.
 Equivalently:
