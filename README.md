@@ -39,7 +39,9 @@ First-order variables range over sets.
 A relation type is specified by a nonempty finite tuple of argument types.
 
 For a relation with argument types $\tau_1,\ldots,\tau_r$, its logical order is defined recursively by
-$\operatorname{ord(R)=1+\max_{1\leq i\leq r}\operatorname{ord}(\tau_i)$$
+$\operatorname{ord(R)=1+\max_{1\leq i\leq r}$$
+\mathrm{ord}(R)=1+\max_{1\leq i\leq r}\mathrm{ord}(\tau_i)
+$$
 
 The order of the type of sets is one.
 
