@@ -38,19 +38,18 @@ No function symbols, function variables, or unexpanded mathematical abbreviation
 ### 2.4. Logical Orders and Relation Types
 
 First-order variables range over sets.
+
 A relation type is specified by a nonempty finite tuple of argument types.
 
-For a relation with argument types $\tau_1,\ldots,\tau_r$, its logical order is defined recursively by
-$\operatorname{ord(R)=1+\max_{1\leq i\leq r}$$
-\mathrm{ord}(R)=1+\max_{1\leq i\leq r}\mathrm{ord}(\tau_i)
-$$
+For a relation R with argument types $\tau_1,\ldots,\tau_r$, its logical order is defined recursively by
+$$\mathrm{ord}(R)=1+\max_{1\leq i\leq r}\mathrm{ord}(\tau_i)$$.
 
 The order of the type of sets is one.
 
 Relations may accept arguments of different logical orders, provided that every argument type has strictly lower order than the relation itself.
 Circular types and self-application are prohibited.
-Every variable and relation type appearing in a formula of $L_n$ must have logical order at most $n$.
-The arity of every relation type, including all recursively nested argument types, must not exceed $n$.
+Every variable and relation type appearing in a formula of $L_n$ must have logical order at most n.
+The arity of every relation type, including all recursively nested argument types, must not exceed n.
 
 ### 2.5. Atomic Formulas
 
