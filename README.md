@@ -70,7 +70,7 @@ A formula belongs to $L_n$ if and only if:
 4. Every relation type satisfies the arity restriction.
 5. Every numerical constant belongs to $\lbrace 0,\ldots,n\rbrace$.
 6. It has exactly one free variable, denoted by $x$, of first-order set type.
-Formulas differing only by consistent renaming of bound variables are identified up to alpha-equivalence.
+Formulas differing only by consistent renaming of bound variables, preserving their types and binding structure, are identified up to alpha-equivalence.
 
 ## 3. Semantics
 
