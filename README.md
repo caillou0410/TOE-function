@@ -99,16 +99,20 @@ An admissible formula cannot directly invoke the TOE function or its own unrestr
 ## 4. The TOE Function
 
 For every positive integer $n$, define:
+
 $$
 S_n=\{m\in\mathbb{N}:\exists\varphi(x)\in L_n,\ \{a\in\mathbb{N}:V\models_n\varphi(a)\}=\{m\}\}
 $$.
 
 Thus, $S_n$ consists of the natural numbers uniquely specified among natural numbers by admissible formulas of $L_n$.
 The TOE function is defined by:
+
 $$
 \mathrm{TOE}(n)=\max(S_n\cup\{0\})
 $$
+
 with the additional convention:
+
 $$
 \mathrm{TOE}(0)=0
 $$
