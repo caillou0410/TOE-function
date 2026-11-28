@@ -11,7 +11,7 @@ For every positive integer $n$, let $L_n$ be the collection of admissible formul
 
 ### 2.1. Logical Symbols
 
-The permitted primitive logical symbols are $$\forall,\ \exists,\ \neg,\ \land,\ \lor,\ \to,\ \leftrightarrow,\ =,\ \in$$
+The permitted primitive logical symbols are $$\forall,\ \exists,\ \neg,\ \land,\ \lor,\ \to,\ \leftrightarrow,\ =,\ \in$$.
 Variables and permitted numerical constants are also treated as symbols.
 
 Formulas are written in prefix notation. Parentheses, commas, and whitespace used solely for presentation are not counted as symbols and do not contribute to the formal syntax.
@@ -28,9 +28,11 @@ Constants greater than $n$ are not permitted as primitive symbols. However, such
 
 Each variable occurrence counts as one symbol.
 The index, logical order, and complete type signature of a variable are regarded as structural information associated with that variable token.
+
 Variable indices have no independent mathematical interpretation and cannot be used to encode numerical constants or arbitrary mathematical objects.
+
 Each quantifier and its bound variable count as two symbols in total.
-An application of an $r$-ary relation variable contributes $r+1$ symbols.
+An application of an r-ary relation variable contributes r + 1 symbols, including the relation variable itself.
 No function symbols, function variables, or unexpanded mathematical abbreviations are permitted.
 
 ### 2.4. Logical Orders and Relation Types
