@@ -12,7 +12,7 @@ For every positive integer $n$, let $L_n$ be the collection of admissible formul
 ### 2.1. Logical Symbols
 
 The permitted primitive logical symbols are $$\forall,\ \exists,\ \neg,\ \land,\ \lor,\ \to,\ \leftrightarrow,\ =,\ \in$$.
-Variables and permitted numerical constants are also treated as symbols.
+First-order set variables, higher-order relation variables (including class variables), and the numerical constants specified in Section 2.2 are also permitted. Each primitive logical symbol, variable token, and numerical constant counts as one symbol.
 
 Formulas are written in prefix notation. Parentheses, commas, and whitespace used solely for presentation are not counted as symbols and do not contribute to the formal syntax.
 
@@ -89,6 +89,8 @@ This construction continues recursively through every permitted finite logical o
 
 Higher-order domains are not assumed to be ordinary sets belonging to $V$. Their existence and interpretation are provided by the external metatheory.
 
+Classes are represented by unary second-order relations on the universe of sets.
+
 ### 3.3. Satisfaction
 
 For an admissible formula $\varphi(x)\in L_n$, write
@@ -134,6 +136,8 @@ The consistency of the complete metatheoretical specification is not established
 For every fixed positive integer $n$, the restrictions on symbol count, logical order, relation arity, and numerical constants ensure that $L_n$ contains only finitely many formulas up to alpha-equivalence.
 
 Each admissible formula uniquely specifies at most one natural number among the natural numbers. Therefore, $S_n\cup\lbrace 0\rbrace$ is finite and nonempty, and its maximum exists and is unique under the stipulated metatheoretical assumptions.
+
+The finiteness of the permitted relation types follows recursively from the bounds on logical order and relation arity.
 
 ## 7. AETERNION
 AETERNION is defined as:
