@@ -2,7 +2,7 @@
 
 ## 1. Introduction
 
-The TOE function is a variable-order definability-based large number function created by me(caillou0410), a South Korean googologist, in November 2026. It is conjectured to surpass many existing large number functions.
+The TOE function is a variable-order definability-based large number function created by me (caillou0410), a South Korean googologist, in November 2026. It is conjectured to surpass many existing large number functions.
 
 ## 2. Formal Definition
 
