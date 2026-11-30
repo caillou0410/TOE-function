@@ -141,10 +141,10 @@ Each admissible formula uniquely specifies at most one natural number among the 
 
 The finiteness of the permitted relation types follows recursively from the bounds on logical order and relation arity.
 
-## 7. AETERNION
-AETERNION is defined as:
+## 7. AETERINON
+AETERINON is defined as:
 
-$$\mathrm{AETERNION}=\mathrm{TOE}^{10}(120)$$
+$$\mathrm{AETERINON}=\mathrm{TOE}^{10}(120)$$
 
 The superscript denotes functional iteration rather than exponentiation.
 Equivalently:
@@ -158,7 +158,7 @@ a_{k+1}=\mathrm{TOE}(a_k)
 $$
 
 $$
-\mathrm{AETERNION}=a_{10}
+\mathrm{AETERINON}=a_{10}
 $$
 
 At each iteration, the previous output determines the next symbol budget, maximum logical order, and maximum relation arity.
@@ -166,7 +166,7 @@ At each iteration, the previous output determines the next symbol budget, maximu
 
 ## Acknowledgements and Authorship
 
-The original TOE construction and the definition of AETERNION were developed by caillou0410 in November 2026.
+The original TOE construction and the definition of AETERINON were developed by caillou0410 in November 2026.
 
 AI-assisted tools were used during the development and preliminary investigation of this construction. Independent mathematical verification is encouraged.
 
